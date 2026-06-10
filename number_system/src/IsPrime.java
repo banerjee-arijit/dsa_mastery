@@ -3,7 +3,7 @@ public class IsPrime {
     //Check if a number is Prime or Not
     //Example Input — n = 7
     //Example Output — Prime
-    public boolean isPrime(int number){
+    public static boolean isPrime(int number){
         int factorCount=0;
         for(int i=1;i<=number;i++){
             if(number%i==0){
@@ -18,7 +18,6 @@ public class IsPrime {
         }
     }
     static void main(String[] args) {
-        IsPrime isPrime=new IsPrime();
-        System.out.println(isPrime.isPrime(7));
+        System.out.println(IsPrime.isPrime(7));
     }
 }
