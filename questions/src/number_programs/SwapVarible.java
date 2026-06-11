@@ -1,3 +1,5 @@
+package number_programs;
+
 public class SwapVarible {
     public void swapValue(int a,int b){
         a=a+b;

@@ -1,3 +1,5 @@
+package number_programs;
+
 public class SumOfDigit {
     public static  int sumOfDigits(int number){
         int sum=0;

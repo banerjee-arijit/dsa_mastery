@@ -1,3 +1,5 @@
+package number_programs;
+
 public class NeonNumber {
     public static String isNeonNumber(int n){
         int square=n*n;

@@ -1,3 +1,5 @@
+package number_programs;
+
 public class CountSet {
     public int hammingWeight(int n) {
         String bit=Integer.toBinaryString(n);

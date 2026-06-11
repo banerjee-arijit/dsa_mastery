@@ -1,3 +1,5 @@
+package number_programs;
+
 public class CompositeNumber {
     public static boolean isCompositeNumber(int number){
         boolean isPrime=IsPrime.isPrime(number);

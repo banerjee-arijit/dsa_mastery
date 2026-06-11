@@ -1,3 +1,5 @@
+package number_programs;
+
 public class SpyNumber {
     public static  String isSpyNumber(int number){
         int sum=0;

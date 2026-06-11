@@ -1,3 +1,5 @@
+package number_programs;
+
 public class PerfectNumber {
     public static String perfectNumber(int number){
         int num=0;

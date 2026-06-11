@@ -1,3 +1,5 @@
+package number_programs;
+
 public class NthFibonacci {
     public  static  int findNthFibonacci(int n){
         int count=1;

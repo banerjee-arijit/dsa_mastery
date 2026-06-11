@@ -1,3 +1,5 @@
+package number_programs;
+
 public class Factorial {
     public static int findFactorial(int number){
         if(number==0)return 1;

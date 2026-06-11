@@ -1,3 +1,5 @@
+package number_programs;
+
 public class Fibonacci {
     public static void printFibonacciSeries(int number){
         int a=0;

@@ -1,3 +1,5 @@
+package number_programs;
+
 public class PrimeNumberUptoN {
     public static void printPrimeNumberUptoN(int n){
         for (int i=2;i<=n;i++){

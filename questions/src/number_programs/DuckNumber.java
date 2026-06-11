@@ -1,3 +1,5 @@
+package number_programs;
+
 public class DuckNumber {
     public static String duckNumber(int n){
         int temp=n;

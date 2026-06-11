@@ -1,3 +1,5 @@
+package number_programs;
+
 public class ReverseANumber {
     public static int reverseNumber(int number){
         int reverse=0;

@@ -1,3 +1,5 @@
+package number_programs;
+
 public class IsPrime {
     //Question 1 —
     //Check if a number is Prime or Not

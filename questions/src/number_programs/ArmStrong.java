@@ -1,3 +1,5 @@
+package number_programs;
+
 public class ArmStrong {
     public static String isArmStrongNumber(int number){
         int sum=0;
@@ -8,7 +10,7 @@ public class ArmStrong {
           sum+=(int)Math.pow(digit,length);
           number/=10;
         }
-        return sum==temp?"ArmStrong":"Not Armstrong";
+        return sum==temp?"number_programs.ArmStrong":"Not Armstrong";
 
     }
     static void main(String[] args) {

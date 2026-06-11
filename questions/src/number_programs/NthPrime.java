@@ -1,3 +1,5 @@
+package number_programs;
+
 public class NthPrime {
     public static int findNthPrime(int number){
         int count=0;

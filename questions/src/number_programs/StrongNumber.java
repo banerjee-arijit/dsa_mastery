@@ -1,3 +1,5 @@
+package number_programs;
+
 public class StrongNumber {
     public  static String isStrongNumber(int number){
         int sum=0;

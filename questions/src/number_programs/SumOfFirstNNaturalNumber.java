@@ -1,3 +1,5 @@
+package number_programs;
+
 public class SumOfFirstNNaturalNumber {
     public  static  int sumOfFirstNNaturalNumber(int n){
         int sum=0;

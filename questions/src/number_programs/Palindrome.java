@@ -1,3 +1,5 @@
+package number_programs;
+
 public class Palindrome {
     public static boolean isPalindrome(int number){
         int temp=number;

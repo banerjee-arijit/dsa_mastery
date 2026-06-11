@@ -1,3 +1,5 @@
+package number_programs;
+
 public class GCD {
     public  static int findGCD(int a,int b) {
     while (b!=0){

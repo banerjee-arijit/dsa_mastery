@@ -1,3 +1,5 @@
+package number_programs;
+
 public class PowerOf2 {
     public boolean isPowerOfTwo(int number){
         while (number>2){
